@@ -1,5 +1,8 @@
 # Write your MySQL query statement below
-select product_name,year,price
-from Sales
-left join Product
-on Sales.product_id = Product.product_id;
+SELECT
+P.PRODUCT_NAME,
+S.YEAR,
+S.PRICE
+FROM SALES AS S
+JOIN PRODUCT AS P
+ON P.PRODUCT_ID=S.PRODUCT_ID
